@@ -1,0 +1,16 @@
+feature,importance,feature_clean
+IsMonthToMonth,0.3648933689822518,Ismonthtomonth
+tenure,0.12870498347821177,Tenure
+TotalCharges,0.10172343981072224,Totalcharges
+InternetService_Fiber optic,0.10140341502900865,Internetservice Fiber Optic
+MonthlyCharges,0.07153235402756355,Monthlycharges
+AvgMonthlyCharge,0.060189221517280934,Avgmonthlycharge
+PaymentMethod_Electronic check,0.03869027488856292,Payment: Electronic Check
+PaperlessBilling,0.01915902410720553,Paperlessbilling
+OnlineSecurity_Yes,0.015243387297358269,Onlinesecurity Yes
+TechSupport_Yes,0.011632094431980523,Techsupport Yes
+HasMultipleServices,0.010750290863018624,Hasmultipleservices
+MultipleLines_Yes,0.009080839224938695,Multiplelines Yes
+SeniorCitizen,0.007832433326839966,Seniorcitizen
+Contract_Two year,0.005635487802392955,Contract: Two Year
+OnlineBackup_Yes,0.0055343543144728185,Onlinebackup Yes
